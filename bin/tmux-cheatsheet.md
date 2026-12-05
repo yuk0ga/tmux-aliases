@@ -1,4 +1,4 @@
-# Shell Aliases (from .bashrc)
+# Shell Aliases (~/.config/tmux/aliases.sh)
 
 ```
 t    new or attach session named after current directory
