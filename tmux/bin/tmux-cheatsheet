@@ -1,0 +1,9 @@
+#!/bin/bash
+# Display tmux cheatsheet, optionally filtered by section
+
+if [[ "$1" == "panes" ]]; then
+    sed -n '/^# Panes/,$ p' ~/bin/tmux-cheatsheet.md
+else
+    sed '/^# Panes/,$ d' ~/bin/tmux-cheatsheet.md
+    echo 'Use: tmux-cheatsheet panes'
+fi
