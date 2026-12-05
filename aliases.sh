@@ -25,8 +25,14 @@ _tmux_session_hash() {
   fi
 }
 
+# 引数があればそれをセッション名にする（t レビュー会）。無ければディレクトリ名 + ハッシュ。
+# -A は「同名があれば作らずにそこへ入る」。
 t() {
-  tmux new-session -A -s "$(basename "$PWD") $(_tmux_session_hash "$PWD")"
+  if [ $# -gt 0 ]; then
+    tmux new-session -A -s "$*"
+  else
+    tmux new-session -A -s "$(basename "$PWD") $(_tmux_session_hash "$PWD")"
+  fi
 }
 
 alias tl="tmux list-sessions -F '#{s/ [a-f0-9][a-f0-9][a-f0-9][a-f0-9]\$//:session_name}' 2>/dev/null || echo 'no sessions'"

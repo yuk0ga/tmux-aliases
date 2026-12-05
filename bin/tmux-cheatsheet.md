@@ -2,6 +2,7 @@
 
 ```
 t    new or attach session named after current directory
+t <name>  ... named whatever you pass (t review)
 tl   list sessions
 ta   attach to last session
 to   attach to a specific session (e.g. to <name>)
