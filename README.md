@@ -2,8 +2,11 @@
 
 複数のマシンで同じシェル環境を使うための設定一式。
 
-dev VPS（Amazon Linux 2023 / arm64、sudo 無し）で育てたものを元にしているが、
-macOS と zsh でも動くようにしてある。
+名前に remote と付いているが、リモートの dev VPS 専用ではない。
+dev VPS（Amazon Linux 2023 / arm64、sudo 無し）で育てたものを元にしていて、
+手元の Mac（zsh）にも同じものが入る。両方に入れる前提で書いてある。
+
+2020年の yuk0ga/dotfiles は Mac の zsh + zplug 設定で、別物。あちらは止まっている。
 
 ## 入れる
 
